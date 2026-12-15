@@ -1,0 +1,19 @@
+{
+  "name": "DJ Davindski – Nummer aanvragen",
+  "short_name": "Verzoekje",
+  "description": "Vraag een nummer aan bij DJ Davindski.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0a18",
+  "theme_color": "#a965ed",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
