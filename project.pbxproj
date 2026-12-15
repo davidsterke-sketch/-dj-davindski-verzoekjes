@@ -1,0 +1,64 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ classes = {};
+ objectVersion = 56;
+ objects = {
+  111111111111111111111111 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DJDavindskiApp.swift; sourceTree = "<group>"; };
+  111111111111111111111112 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+  111111111111111111111113 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DJDavindski.app; sourceTree = BUILT_PRODUCTS_DIR; };
+  222222222222222222222221 = {isa = PBXBuildFile; fileRef = 111111111111111111111111; };
+  222222222222222222222222 = {isa = PBXBuildFile; fileRef = 111111111111111111111112; };
+  333333333333333333333331 = {isa = PBXGroup; children = (333333333333333333333332,333333333333333333333333,); sourceTree = "<group>"; };
+  333333333333333333333332 = {isa = PBXGroup; children = (111111111111111111111111,111111111111111111111112,); path = DJDavindski; sourceTree = "<group>"; };
+  333333333333333333333333 = {isa = PBXGroup; children = (111111111111111111111113,); name = Products; sourceTree = "<group>"; };
+  444444444444444444444441 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (222222222222222222222221,); runOnlyForDeploymentPostprocessing = 0; };
+  444444444444444444444442 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (222222222222222222222222,); runOnlyForDeploymentPostprocessing = 0; };
+  444444444444444444444443 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  555555555555555555555551 = {isa = PBXNativeTarget; buildConfigurationList = 666666666666666666666662; buildPhases = (444444444444444444444441,444444444444444444444443,444444444444444444444442,); buildRules = (); dependencies = (); name = DJDavindski; productName = DJDavindski; productReference = 111111111111111111111113; productType = "com.apple.product-type.application"; };
+  555555555555555555555552 = {isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; TargetAttributes = {555555555555555555555551 = {CreatedOnToolsVersion = 16.0;};};}; buildConfigurationList = 666666666666666666666661; compatibilityVersion = "Xcode 14.0"; developmentRegion = nl; hasScannedForEncodings = 0; knownRegions = (nl,en,Base); mainGroup = 333333333333333333333331; productRefGroup = 333333333333333333333333; projectDirPath = ""; projectRoot = ""; targets = (555555555555555555555551,); };
+  666666666666666666666661 = {isa = XCConfigurationList; buildConfigurations = (777777777777777777777771,777777777777777777777772,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  666666666666666666666662 = {isa = XCConfigurationList; buildConfigurations = (777777777777777777777773,777777777777777777777774,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  777777777777777777777771 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CODE_SIGN_STYLE = Automatic; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+  777777777777777777777772 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; CODE_SIGN_STYLE = Automatic; IPHONEOS_DEPLOYMENT_TARGET = 17.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+  777777777777777777777773 = {isa = XCBuildConfiguration; buildSettings = {
+   ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+   CODE_SIGN_STYLE = Automatic;
+   CURRENT_PROJECT_VERSION = 1;
+   GENERATE_INFOPLIST_FILE = YES;
+   INFOPLIST_KEY_CFBundleDisplayName = "DJ Davindski";
+   INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+   INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+   INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+   INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait";
+   IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+   MARKETING_VERSION = 1.0;
+   PRODUCT_BUNDLE_IDENTIFIER = "nl.djdavindski.verzoekjes";
+   PRODUCT_NAME = "$(TARGET_NAME)";
+   SDKROOT = iphoneos;
+   SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+   SWIFT_EMIT_LOC_STRINGS = YES;
+   SWIFT_VERSION = 5.0;
+   TARGETED_DEVICE_FAMILY = "1,2";
+  }; name = Debug; };
+  777777777777777777777774 = {isa = XCBuildConfiguration; buildSettings = {
+   ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+   CODE_SIGN_STYLE = Automatic;
+   CURRENT_PROJECT_VERSION = 1;
+   GENERATE_INFOPLIST_FILE = YES;
+   INFOPLIST_KEY_CFBundleDisplayName = "DJ Davindski";
+   INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+   INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+   IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+   MARKETING_VERSION = 1.0;
+   PRODUCT_BUNDLE_IDENTIFIER = "nl.djdavindski.verzoekjes";
+   PRODUCT_NAME = "$(TARGET_NAME)";
+   SDKROOT = iphoneos;
+   SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+   SWIFT_EMIT_LOC_STRINGS = YES;
+   SWIFT_VERSION = 5.0;
+   TARGETED_DEVICE_FAMILY = "1,2";
+  }; name = Release; };
+ };
+ rootObject = 555555555555555555555552;
+}
