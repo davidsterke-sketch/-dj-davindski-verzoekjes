@@ -22,3 +22,22 @@ Verzoekjessite: https://davidsterke-sketch.github.io/-dj-davindski-verzoekjes/
 Privé DJ-dashboard: https://davidsterke-sketch.github.io/-dj-davindski-verzoekjes/dashboard.html
 
 Tot de database is ingesteld, staat inzenden bewust uit en verschijnt een melding. Gasten hoeven geen account te maken. Alleen de geregistreerde DJ-admin kan berichten lezen. Voor grotere feesten is een CAPTCHA/rate limiter aan te bevelen.
+
+
+## Gratis pushmeldingen via ntfy (proefopstelling)
+Er is een DATABASE INSERT-trigger ingesteld: `dj_request_ntfy_notification`.
+Deze triggert bij een nieuw muziekverzoekje en probeert via `pg_net`
+een ntfy-melding te versturen. Het topic wordt alleen in Supabase Vault opgeslagen,
+niet in de publieke site of GitHub. Het bericht bevat geen gastnaam of liedgegevens.
+Wie het privétopic weet, kan de meldingen lezen; deel het dus niet publiek.
+
+Installeer op je telefoon de ntfy-app: https://ntfy.sh
+Abonneer je op het privétopic dat bij inrichting is verstrekt.
+
+BELANGRIJKE TESTSTATUS (15-12-2026):
+Het technisch versturen is getest, maar ntfy.sh gaf HTTP 429:
+'daily message quota reached'. De meldingen kunnen dus nog NIET
+als betrouwbaar of operationeel worden beschouwd. Dit kan onder meer
+voorkomen als Supabase via een gedeeld IP-adres de gratis limiet raakt.
+De verzoekjes worden wel in Supabase opgeslagen. Pas na een geslaagde
+echte push-test kan deze functie als actief worden beschouwd.
