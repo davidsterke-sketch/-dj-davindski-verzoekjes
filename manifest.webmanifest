@@ -1,0 +1,31 @@
+{
+  "name": "DJ Davindski – Verzoekjes Dashboard",
+  "short_name": "DJ Davindski",
+  "description": "Beheer live muziekverzoekjes als DJ Davindski.",
+  "id": "./dashboard.html",
+  "start_url": "./dashboard.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c0b19",
+  "theme_color": "#a965ed",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Verzoekjes beheren",
+      "short_name": "Dashboard",
+      "url": "./dashboard.html"
+    },
+    {
+      "name": "Verzoekje aanvragen",
+      "short_name": "Verzoekjes",
+      "url": "./"
+    }
+  ]
+}
