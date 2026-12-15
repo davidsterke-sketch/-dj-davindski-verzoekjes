@@ -4,8 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'DJDavindski/**'
-      - 'DJDavindski.xcodeproj/**'
+      - 'iOSApp/**'
+      - 'project.yml'
       - '.github/workflows/build-ipa.yml'
 jobs:
   build:
@@ -13,11 +13,13 @@ jobs:
     permissions:
       contents: read
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Controleer Xcode project
-        run: xcodebuild -list -project DJDavindski.xcodeproj
-      - name: Bouw app voor echte iPhone zonder certificaat
+      - uses: actions/checkout@v4
+      - name: Genereer Xcode-project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+          xcodebuild -list -project DJDavindski.xcodeproj
+      - name: Bouw unsigned iPhone-app
         run: |
           xcodebuild -project DJDavindski.xcodeproj -scheme DJDavindski -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$PWD/build/DerivedData" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY='' clean build
       - name: Maak unsigned IPA
@@ -26,7 +28,7 @@ jobs:
           cp -R build/DerivedData/Build/Products/Release-iphoneos/DJDavindski.app build/Payload/
           cd build
           zip -qr DJDavindski-unsigned.ipa Payload
-      - name: Publiceer download
+      - name: Upload IPA als artifact
         uses: actions/upload-artifact@v4
         with:
           name: DJDavindski-unsigned-IPA
