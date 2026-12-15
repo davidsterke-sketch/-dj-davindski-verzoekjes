@@ -1,0 +1,18 @@
+workflows:
+  dj-davindski-unsigned-ios:
+    name: DJ Davindski - gratis ongetekende IPA
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+    scripts:
+      - name: Bouw iPhone app
+        script: |
+          xcodebuild -project DJDavindski.xcodeproj -scheme DJDavindski -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$CM_BUILD_DIR/build/DerivedData" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY='' clean build
+      - name: Maak IPA
+        script: |
+          mkdir -p build/Payload
+          cp -R build/DerivedData/Build/Products/Release-iphoneos/DJDavindski.app build/Payload/
+          (cd build && zip -qr DJDavindski-unsigned.ipa Payload)
+    artifacts:
+      - build/DJDavindski-unsigned.ipa
